@@ -36,6 +36,7 @@ This is a repository for a Universal-Updater Unistore that hosts mods for Minecr
 | Hypid | <ul><li>Skinathon Winners 2025</li></ul> |
 | ItsPoofy | <ul><li>NuMC3DS - 1.10 Update</li></ul> |
 | KrftRV249 | <ul><li>Random Loot Mod</li><li>Guns Mod</li><li>Instant Eating Mod</li></ul> |
+| l0stgirl1225 | <ul><li>Space and stars 3DS port</li></ul> |
 | linuxwizard | <ul><li>Mipmapping Patch (1.0 Only)</li></ul> |
 | minanations | <ul><li>Skinathon Winners 2026</li></ul> |
 | Nawrek | <ul><li>JoJo's Bizarre Adventure Skins</li><li>Halloween Mash-Up Pack Port</li><li>MC3DS-Polish</li></ul> | 
@@ -47,6 +48,7 @@ This is a repository for a Universal-Updater Unistore that hosts mods for Minecr
 | Ruff64 | <ul><li>The Dropper: 3DS Remaster</li></ul> |
 | SparkTheDog | <ul><li>Dennis Painting</li></ul> |
 | STBUniverse | <ul><li>STB-MC3DS Unistore</li><li>Vanilla 1.20 Textures Port</li></ul> |
+| StickyNoteSkye | <ul><li>Skye's Mojangles Consistency</li></ul> |
 | susbaconhairman | <ul><li>Adventure Time Mashup Pack</li></ul> |
 | TheBrickPublic | <ul><li>Skinathon Winners 2025</li></ul> |
 | TheRustico36 | <ul><li>Cleann'slick GUI</li><li>New Base Skins Port</li><li>Legacy Console Default Skin Pack Port</li></ul> |

@@ -9,7 +9,7 @@
         "sheetURL": "https://github.com/Minecraft-3DS-Community/Minecraft-3ds-unistore/raw/main/mc3ds.t3x",
         "bg_index": 1,
         "bg_sheet": 0,
-        "revision": 114,
+        "revision": 115,
         "version": 3
     },
     "storeContent": [
@@ -14021,11 +14021,120 @@
                   },
                   {
                      "type": "promptMessage",
-                     "message": "This world requires Its Poofy's 1.10 Update which is also on this unistore! For help, check our Discord server https://discord.com/invite/PcfekvmjSw",
+                     "message": "This world requires the Community 1.10 Update which is also on this unistore! For help, check our Discord server https://discord.com/invite/PcfekvmjSw",
+                     "count": 1
+                  }
+               ]
+            }
+         },
+         {
+            "info":{
+               "title":"Skye's Mojangles Consistency",
+               "author":"StickyNoteSkye",
+               "version":"1.10",
+               "category":["Texture Pack"],
+               "console":["3DS"],
+               "description":"A fresh set of 8x8 GUI retextures for visual consistency with Cracko298's \"Mojangles Font\" mod! (Compatible with 1.10)",
+               "license":"unknown",
+               "releasenotes": "",
+               "screenshots": [
+                  {
+                     "description": "Image 1",
+                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/mojanglesconsistency-1.png"
+                  },
+                  {
+                     "description": "Image 1",
+                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/mojanglesconsistency-2.png"
+                  },
+                  {
+                     "description": "Image 3",
+                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/mojanglesconsistency-3.png"
+                  }
+               ],
+               "icon_index":128,
+               "sheet_index":0,
+               "last_updated":"2026-11-19 at 17:54 (CST)"
+            },
+            "Mojangles Consistency (1.10)":{
+               "size":"31 KB",
+               "script":[
+                  {
+                     "type": "downloadFile",
+                     "file": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/textures/SkyesMojanglesConsistency.zip",
+                     "output": "sdmc:/Minecraft 3DS/SkyesMojanglesConsistency.zip"
+                  },
+                  {
+                     "type": "extractFile",
+                     "file": "sdmc:/Minecraft 3DS/SkyesMojanglesConsistency.zip",
+                     "input": "US/",
+                     "output": "sdmc:/"
+                  },
+                  {
+                     "type": "deleteFile",
+                     "file": "sdmc:/Minecraft 3DS/SkyesMojanglesConsistency.zip"
+                  },
+                  {
+                     "type": "promptMessage",
+                     "message": "This mod requires the Community 1.10 Update which is also on this unistore! For help, check our Discord server https://discord.com/invite/PcfekvmjSw",
+                     "count": 1
+                  }
+               ]
+            }
+         },
+         {
+            "info":{
+               "title":"Space and stars 3DS port",
+               "author":"l0stgirl1225, Irvis",
+               "version":"1.10",
+               "category":["Texture Pack"],
+               "console":["3DS"],
+               "description":"This is a simple 3DS port of the Space and stars 3DS resource pack made by Irvis on curseforge, who gave me permission to upload this. It gives the UI a space theme, featuring stars and stuff. \"Glory to Space Cakes\" NOTE: 1.10 ONLY",
+               "license":"unknown",
+               "releasenotes": "",
+               "screenshots": [
+                  {
+                     "description": "Image 1",
+                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/mojanglesconsistency-1.png"
+                  },
+                  {
+                     "description": "Image 1",
+                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/mojanglesconsistency-2.png"
+                  },
+                  {
+                     "description": "Image 3",
+                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/mojanglesconsistency-3.png"
+                  }
+               ],
+               "icon_index":129,
+               "sheet_index":0,
+               "last_updated":"2026-11-26 at 23:55 (CST)"
+            },
+            "Space and stars 3DS (1.10)":{
+               "size":"47 KB",
+               "script":[
+                  {
+                     "type": "downloadFile",
+                     "file": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/textures/SpaceAndStarsResourcePack.zip",
+                     "output": "sdmc:/Minecraft 3DS/SpaceAndStarsResourcePack.zip"
+                  },
+                  {
+                     "type": "extractFile",
+                     "file": "sdmc:/Minecraft 3DS/SpaceAndStarsResourcePack.zip",
+                     "input": "/",
+                     "output": "sdmc:/"
+                  },
+                  {
+                     "type": "deleteFile",
+                     "file": "sdmc:/Minecraft 3DS/SpaceAndStarsResourcePack.zip"
+                  },
+                  {
+                     "type": "promptMessage",
+                     "message": "This mod requires the Community 1.10 Update which is also on this unistore! For help, check our Discord server https://discord.com/invite/PcfekvmjSw",
                      "count": 1
                   }
                ]
             }
          }
+
       ]
    }
