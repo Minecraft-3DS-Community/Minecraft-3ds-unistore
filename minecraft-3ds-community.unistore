@@ -9,7 +9,7 @@
         "sheetURL": "https://github.com/Minecraft-3DS-Community/Minecraft-3ds-unistore/raw/main/mc3ds.t3x",
         "bg_index": 1,
         "bg_sheet": 0,
-        "revision": 115,
+        "revision": 116,
         "version": 3
     },
     "storeContent": [
@@ -14093,16 +14093,8 @@
                "releasenotes": "",
                "screenshots": [
                   {
-                     "description": "Image 1",
-                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/mojanglesconsistency-1.png"
-                  },
-                  {
-                     "description": "Image 1",
-                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/mojanglesconsistency-2.png"
-                  },
-                  {
-                     "description": "Image 3",
-                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/mojanglesconsistency-3.png"
+                     "description": "No image is available. Sorry.",
+                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/no-img.png"
                   }
                ],
                "icon_index":129,
@@ -14121,7 +14113,7 @@
                      "type": "extractFile",
                      "file": "sdmc:/Minecraft 3DS/SpaceAndStarsResourcePack.zip",
                      "input": "/",
-                     "output": "sdmc:/"
+                     "output": "sdmc:/Minecraft 3DS/"
                   },
                   {
                      "type": "deleteFile",
