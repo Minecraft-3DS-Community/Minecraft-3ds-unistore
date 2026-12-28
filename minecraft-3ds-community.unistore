@@ -9,7 +9,7 @@
         "sheetURL": "https://github.com/Minecraft-3DS-Community/Minecraft-3ds-unistore/raw/main/mc3ds.t3x",
         "bg_index": 1,
         "bg_sheet": 0,
-        "revision": 116,
+        "revision": 117,
         "version": 3
     },
     "storeContent": [
@@ -14093,8 +14093,12 @@
                "releasenotes": "",
                "screenshots": [
                   {
-                     "description": "No image is available. Sorry.",
-                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/no-img.png"
+                     "description": "Image 1",
+                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/space-and-stars-1.png"
+                  },
+                  {
+                     "description": "Image 2",
+                     "url": "https://github.com/Minecraft-3DS-Community/minecraft-3ds-unistore/raw/main/res/screenshots/space-and-stars-2.png"
                   }
                ],
                "icon_index":129,
